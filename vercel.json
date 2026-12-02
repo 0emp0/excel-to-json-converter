@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/lab/excel-to-json-converter", "destination": "/index.html" },
+    { "source": "/lab/excel-to-json-converter/(.*)", "destination": "/$1" }
+  ]
+}
